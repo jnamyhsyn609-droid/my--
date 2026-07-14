@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دیجی‌کالای من (تمام صفحه لپ‌تاپ)</title>
+
+<!-- استفاده از Font Awesome برای آیکون‌ها -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+  /* تنظیمات عمومی فونت */
+  body {
+    margin: 0;
+    font-family: "Vazirmatn", sans-serif; 
+    background-color: #f5f5f5;
+    overflow-x: hidden;
+  }
+
+  /* Overlay حذف شد، اما برای اطمینان از اینکه محتوای اصلی دیده می‌شود */
+  .overlay {
+    display: none; /* کاملا مخفی شد */
+  }
+  
+  /* پنل کاربری برای حالت دسکتاپ */
+  .account-panel {
+    position: fixed;
+    top: 0;
+    right: -100%; /* شروع در حالت مخفی (کل صفحه) */
+    width: 100%; /* عرض کامل صفحه */
+    height: 100vh;
+    background: #ffffff;
+    box-shadow: none; /* سایه دسکتاپ لازم نیست */
+    transition: right 0.3s ease;
+    z-index: 1500;
+    overflow-y: auto;
+  }
+
+  .account-panel.show {
+    right: 0; /* نمایش با حرکت به سمت راست */
+  }
+  
+  /* Media Query: برای تعریف رفتار اصلی در دسکتاپ */
+  @media (min-width: 768px) {
+    .account-panel {
+        /* در حالت نمایش، عرض را روی 100% تنظیم کرده‌ایم */
+        width: 100%;
+    }
+  }
+
+  /* استایل‌های داخلی بدون تغییر (هدر، بخش سفارشات و لیست‌ها) */
+  .panel-header {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    background: #f9f9f9;
+  }
+
+  .panel-header i {
+    font-size: 26px;
+    color: #e5002e; 
+    margin-left: 10px;
+  }
+
+  .panel-header h2 {
+    margin: 0;
+    font-size: 18px;
+  }
+
+  .close-btn {
+    margin-right: auto;
+    background: none;
+    border: none;
+    font-size: 22px;
+    color: #666;
+    cursor: pointer;
+    padding: 5px;
+  }
+
+  .orders-section {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 20px 10px;
+    border-bottom: 1px solid #eee;
+  }
+
+  .order-item {
+    flex: 1;
+    cursor: pointer;
+  }
+
+  .order-item i {
+    font-size: 35px;
+  }
+
+  .order-item span {
+    display: block;
+    font-size: 13px;
+    color: #555;
+    margin-top: 5px;
+  }
+
+  .menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .menu-item {
+    display: flex;
+    align-items: center;
+    padding: 14px 18px;
+    border-bottom: 1px solid #f2f2f2;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+
+  .menu-item:hover {
+    background: #f8f8f8;
+  }
+
+  .menu-item i {
+    font-size: 18px;
+    color: #555;
+    margin-left: 14px;
+    width: 28px;
+    text-align: center;
+  }
+
+  .menu-item span {
+    flex: 1;
+    font-size: 15px;
+    color: #333;
+  }
+
+  .menu-item .fa-chevron-left {
+    color: #bbb;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+
+<div class="account-panel" id="accountPanel">
+  <div class="panel-header">
+    <img src="پوشه عکس ها/عکس خودم.jpeg" alt="image" style="border-radius: 35px; width:50px;">
+    <h2>محمد حسن طعیمه زاده</h2>
+   
+  </div>
+
+  <div class="orders-section">
+    <!-- (آیتم‌های سفارش مشابه قبل) -->
+    <div class="order-item">
+      <i class="fa-solid fa-cloud" style="color:#009fe3;"></i>
+      <span>جاری</span>
+    </div>
+    <div class="order-item">
+      <i class="fa-solid fa-check-circle" style="color:#1cc800;"></i>
+      <span>تحویل‌شده</span>
+    </div>
+    <div class="order-item">
+      <i class="fa-solid fa-times-circle" style="color:#ff4b4b;"></i>
+      <span>لغوشده</span>
+    </div>
+    <div class="order-item">
+      <i class="fa-solid fa-undo" style="color:#ffae00;"></i>
+      <span>مرجوعی</span>
+    </div>
+    <!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نوار پایین حرفه‌ای دیجی‌کالا</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+  body {
+    margin: 0;
+    font-family: "IRANSans", sans-serif;
+    direction: rtl;
+    background-color: #f5f5f5;
+  }
+
+  .bottom-nav {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    height: 65px;
+    background-color: #fff;
+    border-top: 1px solid #ddd;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 100;
+    box-shadow: 0 -1px 5px rgba(0,0,0,0.05);
+  }
+
+  .nav-item {
+    text-align: center;
+    color: #666;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+  }
+
+  .nav-item i {
+    font-size: 23px;
+    display: block;
+    margin-bottom: 4px;
+    transition: transform 0.25s ease;
+  }
+
+  .nav-item.active {
+    color: #d32f2f;
+    transform: translateY(-4px);
+  }
+
+  .nav-item.active i {
+    transform: scale(1.2);
+  }
+
+  .nav-item:hover {
+    color: #d32f2f;
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+</style>
+
+</head>
+<body>
+
+<!-- نوار پایین -->
+<div class="bottom-nav" id="bottomNav">
+  <div class="nav-item active"><a href="دیجی کالا .html"><i class="fa-solid fa-house"></i>خانه</a></div>
+  <div class="nav-item"><a href="دسته بندی.html"><i class="fa-solid fa-list"></i>دسته‌بندی</a></div>
+  <div class="nav-item"><a href="سبد خرید.html"><i class="fa-solid fa-cart-shopping"></i>سبد خرید</a></div>
+  <div class="nav-item"><a href="#"><i class="fa-solid fa-magnet"></i>مگنت</a></div>
+  <div class="nav-item"><a href="دیجی کالای من.html"><i class="fa-solid fa-user"></i>دیجی‌کالای من</a></div>
+</div>
+
+<script>
+  const navItems = document.querySelectorAll(".nav-item");
+  navItems.forEach(item => {
+    item.addEventListener("click", () => {
+      navItems.forEach(i => i.classList.remove("active"));
+      item.classList.add("active");
+    });
+  });
+</script>
+
+</body>
+</html>
+  </div>
+
+  <ul class="menu-list">
+    <!-- (آیتم‌های منو مشابه قبل) -->
+    <li class="menu-item"><i class="fa-solid fa-star" style="color:#b36bff;"></i><span>پلاس</span><i class="fa-solid fa-chevron-left"></i></li>
+    <li class="menu-item"><i class="fa-solid fa-heart"></i><span>لیست‌های من</span><i class="fa-solid fa-chevron-left"></i></li>
+<li class="menu-item"><i class="fa-solid fa-comment-dots"></i><span>دیدگاه‌ها و پرسش‌ها</span><i class="fa-solid fa-chevron-left"></i></li>
+    <li class="menu-item"><i class="fa-solid fa-location-dot"></i><span>آدرس‌ها</span><i class="fa-solid fa-chevron-left"></i></li>
+    <li class="menu-item"><i class="fa-solid fa-user-group"></i><span>دعوت از دوستان</span><i class="fa-solid fa-chevron-left"></i></li>
+    <li class="menu-item"><i class="fa-solid fa-gift"></i><span>کارت‌های هدیه</span><i class="fa-solid fa-chevron-left"></i></li>
+    <li class="menu-item"><i class="fa-solid fa-gear"></i><span>تنظیمات مگنت</span><i class="fa-solid fa-chevron-left"></i></li>
+    <li class="menu-item"><i class="fa-solid fa-id-card"></i><span>اطلاعات حساب کاربری</span><i class="fa-solid fa-chevron-left"></i></li>
+  </ul>
+</div>
+
+
+<!-- کدهای جاوااسکریپت -->
+<script>
+  const panel = document.getElementById('accountPanel');
+
+  function openPanel() {
+    panel.classList.add('show');
+  }
+
+  function closePanel() {
+    panel.classList.remove('show');
+  }
+
+  // اجرای تابع باز شدن بلافاصله پس از بارگذاری صفحه
+  document.addEventListener('DOMContentLoaded', (event) => {
+    openPanel();
+  });
+</script>
+<body>
+    
+</body>
+</body>
+</html>

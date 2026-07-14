@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ورود به سیستم</title>
+  <style>
+    
+    /* --- تنظیمات عمومی و فونت --- */
+    
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    }
+    
+
+    /* --- المان پس‌زمینه (تصویر) --- */
+    
+    .background-image {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    /* --- بدنه اصلی --- */
+    
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #1a1a1a;
+    }
+
+    /* --- کارت لاگین (Glassmorphism) --- */
+    
+    .login-card {
+      width: 360px;
+      padding: 45px 40px;
+      border-radius: 25px;
+      background: rgba(255, 255, 255, 0.08); 
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.7),
+                  0 0 25px rgba(0, 150, 255, 0.3);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: white;
+      text-align: center; /* 1. وسط‌چین کردن محتوای کارت */
+      position: relative; 
+      z-index: 1;
+    }
+
+    .login-card h2 {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 35px;
+      letter-spacing: 1.5px;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    }
+
+    /* استایل برای قرارگیری فیلدها به صورت عمودی */
+    .form-group {
+        margin-bottom: 20px; /* فاصله بین فیلدها */
+    }
+
+    label {
+      display: block; /* 2 & 3. نمایش به صورت بلاک برای وسط‌چین کردن بهتر */
+      color: #000000;
+      font-size: 15px; /* افزایش سایز نسبت به قبل */
+      letter-spacing: 1.5px;
+      margin-bottom: 8px; /* فاصله بیشتر از بالا */
+      opacity: 0.85;
+      font-weight: 400;
+    }
+
+
+    input {
+      width: 100%;
+      height: 48px;
+      border: none;
+      border-radius: 28px;
+      padding: 0 20px;
+      background: rgba(255, 255, 255, 0.15);
+      color: #fff;
+      outline: none;
+      font-size: 14px;
+      transition: all 0.3s ease;
+    }
+
+    input:focus {
+      background: rgba(255, 255, 255, 0.25);
+      box-shadow: 0 0 12px rgba(0, 150, 255, 0.4); 
+    }
+
+    /* --- دکمه --- */
+    button {
+      width: 100%;
+      height: 48px;
+      border-radius: 28px;
+      border: none;
+      background: linear-gradient(120deg, #007bff 0%, #00aaff 100%);
+      box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4);
+      color: rgb(0, 0, 0);
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: 1px;
+      cursor: pointer;
+      transition: all 0.3s ease-in-out;
+      margin-top: 10px; /* کمی فاصله از فیلد رمز عبور */
+    }
+
+    button:hover {
+      background: linear-gradient(120deg, #00aaff 0%, #007bff 100%);
+      box-shadow: 0 6px 20px rgba(0, 123, 255, 0.7);
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+<body>
+  <!-- تصویر پس‌زمینه (همانند قبل) -->
+  
+  <img src="">
+   
+
+  <div class="login-card">
+    <h2>ورود</h2>
+    <form>
+      <!-- برای اعمال بهتر وسط‌چینی، هر لیبل و اینپوت را در یک گروپ قرار دادم -->
+      
+      <div class="form-group">
+        <label for="username">نام کاربری</label>
+        <input type="text" id="username" placeholder="User Name">
+      </div>
+      
+      <div class="form-group">
+        <label for="password">رمز عبور</label>
+        <input type="password" id="password" placeholder="Password">
+      </div>
+      
+      <button type="submit">ورود</button>
+    </form>
+    <a href="دیجی کالا .html"><button>برگشتن صفحه اصلی</button></a>
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(to right, rgba(6, 240, 220, 0.597), rgba(249, 4, 167, 0.597), rgba(6, 87, 248, 0.597), rgba(253, 1, 182, 0.597));
+      }
+      
+      
+
+      
+      
+  
+  

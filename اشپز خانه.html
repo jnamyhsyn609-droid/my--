@@ -1,0 +1,498 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>دیجی کالا یکی از بزرگ ترین سایت ایران است</title>
+</head>
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فروشگاه</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        #search-bar {
+            width: 80%;
+            padding: 10px;
+            margin: 20px auto;
+            display: block;
+        }
+        .product {
+            padding: 10px;
+            border: 1px solid #ebeee2;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+   
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Document</title>
+</head>
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صفحه نمونه دیجی‌کالا (نسخه اسلایدر)</title>
+
+  <!-- آیکون‌ها -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css">
+
+  <style>
+    body {
+      font-family: "Vazir", sans-serif;
+      margin: 0;
+      background-color: #efefe59c;
+      direction: rtl;
+    }
+
+    /* ---------- Header (بدون تغییر) ---------- */
+    header {
+      background-color: #e0d9d9;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      border-bottom: 1px solid #f8f6f6;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header .logo {
+      color: #FF304C;
+      font-weight: bold;
+      font-size: 24px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    header input[type="text"] {
+      width: 50%;
+      padding: 8px 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+      background-color: #f9f9f9;
+    }
+    header .actions {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    header .actions a {
+      color: #333;
+      text-decoration: none;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      transition: color 0.2s;
+    }
+    header .actions a:hover {
+      color: #FF304C;
+    }
+
+    /* ---------- Categories (بدون تغییر) ---------- */
+    .categories {
+      background-color: white;
+      display: flex;
+      overflow-x: auto;
+      white-space: nowrap;
+      padding: 10px;
+      border-bottom: 1px solid #eee;
+    }
+    .categories div {
+      display: inline-block;
+      padding: 8px 15px;
+      margin: 0 5px;
+      border-radius: 20px;
+      background-color: #fafafa;
+      border: 1px solid #eee;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+      font-size: 14px;
+    }
+    .categories div:hover {
+      background-color: #f0f0f0;
+    }
+
+    /* ---------- CSS Slider Styles ---------- */
+    .slider-container {
+      margin: 20px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .slider {
+      position: relative;
+      display: flex;
+      width: 100%;
+      height: 300px; /* ارتفاع ثابت برای اسلایدها */
+    }
+
+    .slide {
+      min-width: 100%;
+      transition: transform 0.5s ease-in-out;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    /* تنظیم رنگ‌های مختلف برای تشخیص اسلایدها */
+    #slide1 { background-color: #f61a30; color: rgb(248, 248, 248); }
+    #slide2 { background-color: #318ecc; color: rgb(217, 217, 217); }
+    #slide3 { background-color: #2ebc69; color: rgb(237, 235, 235); }
+
+    .slide-content {
+      text-align: center;
+    }
+    .slide-content h2 {
+      font-size: 32px;
+      margin: 0 0 10px 0;
+    }
+    .slide-content p {
+      font-size: 18px;
+      margin: 0;
+    }
+    .slide-content img {
+        width: 200px;
+        margin-top: 15px;
+        /* حذف سایه اصلی و اضافه کردن سایه مناسب برای پس‌زمینه رنگی */
+        filter: drop-shadow(0 4px 8px rgba(5, 5, 5, 0.3));
+    }
+
+    /* رادیو باتن‌ها (مخفی) */
+    .slider-nav input[type="radio"] {
+      display: none;
+    }
+
+    /* جابجایی اسلایدها با انتخاب رادیو باتن */
+    #radio1:checked ~ .slider { transform: translateX(0%); }
+    #radio2:checked ~ .slider { transform: translateX(-100%); }
+    #radio3:checked ~ .slider { transform: translateX(-200%); }
+
+    /* نشانگرهای پیمایش (Dots) */
+    .slider-dots {
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    .slider-dots label {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      margin: 0 5px;
+      border-radius: 50%;
+      background-color: #bbb;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+#radio1:checked ~ .slider-dots label[for="radio1"],
+    #radio2:checked ~ .slider-dots label[for="radio2"],
+    #radio3:checked ~ .slider-dots label[for="radio3"] {
+      background-color: #f6061e;
+    }
+
+    /* ---------- Product Row (بدون تغییر) ---------- */
+    .product-row-title {
+        padding: 0 20px;
+        margin-top: 20px;
+        font-size: 18px;
+        color: #333;
+    }
+    .product-row {
+      background-color: white;
+      margin: 0 20px 20px 20px;
+      border-radius: 10px;
+      padding: 15px;
+      display: flex;
+      justify-content: flex-start;
+      gap: 20px;
+      overflow-x: auto;
+      border: 1px solid #eee;
+      overflow: hidden;
+    }
+    .product {
+      flex: 0 0 160px;
+      background-color: #fafafa;
+      border: 1px solid #eee;
+      border-radius: 8px;
+      padding: 10px;
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .product:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    .product img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain; /* بهتر برای نمایش محصولات */
+      margin-bottom: 10px;
+    }
+    .product-name {
+      font-size: 14px;
+      margin-bottom: 5px;
+      color: #333;
+    }
+    .product-price {
+      color: #ff304c;
+      font-weight: bold;
+    }
+
+    /* ---------- Footer (بدون تغییر) ---------- */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #fff;
+      border-top: 1px solid #ddd;
+      color: #666;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header (همان قبل) -->
+  <header>
+    <div class="logo">
+     <img src="پوشه عکس ها/اشپز خانه.png" alt="image" style="border-radius: 25px; width:180px;">
+    </div>
+   <!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فروشگاه</title>
+<style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        #search-bar {
+            width: 80%;
+            padding: 10px;
+            margin: 20px auto;
+            display: block;
+        }
+        .product {
+            padding: 10px;
+            border: 1px solid #ddd;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <input type="text" id="search-bar" placeholder="محصول را جستجو کنید">
+ <a href="#"a> <img src="پوشه عکس ها/photo22776192027 - Copy - Copy.jpg" alt="image" style="border-radius: 30px; width:35px;">
+    <div id="product-list">
+
+      
+        
+    </div>
+
+<script>
+  
+        document.getElementById('search-bar').addEventListener('keyup', function() {
+            let filter = this.value.toLowerCase();
+            let products = document.querySelectorAll('.product');
+
+            products.forEach(function(product) {
+                if (product.textContent.toLowerCase().includes(filter)) {
+                    product.style.display = '';
+                } else {
+                    product.style.display = 'none';
+                }
+            });
+        });
+        
+    </script>
+    
+</body>
+</html>
+    <div class="actions">
+      <a href="ورود به حساب.html"a> <img src="پوشه عکس ها/photo22786397787.jpg" alt="image" style="border-radius: 30px; width:35px;">
+
+     
+    </div>
+  </header>
+
+  <!-- Categories (همان قبل) -->
+  <div class="categories">
+    <a href="گوشی وموبایل.html"><div>گوشی موبایل</div>
+      <a href="اشپز خانه.html"><div>خانه و اشپز خانه</div>
+        <a href="پوشاک.html"><div>مود و پوشاک</div>
+          <a href="اسباب بازی.html"><div>اسبا بازی</div>
+            <a href="زیبایی و سلامت.html"><div>زیبایی و سلامت</div>
+              <a href="لوازم تحریر.html"><div>لوازم تحریر</div>
+                <a href="کالای دیجیتال.html"><div>کالای دیجی تال</div>
+                  <a href="ورزش و سفر.html"><div>ورزش و سفر</div>
+                    
+                    
+    </div>
+    <div class="product-row-title"></div>
+<div class="product-row">
+    <div class="product">
+      <img src="پوشه عکس ها/دایره.jpg" alt="image" style="border-radius: 10px; width:100px;">
+      <div class="product-name">کفش مردانه چرم</div>
+            <div class="product-price">۴۵۹٬۰۰۰ تومان</div>
+           <a href=""><button style="background-color: #f00a0a;color:#ffffff;font-size: 16PX">مشاهده جزئیات</button></a>
+          </div>
+
+
+
+          <div class="product">
+            <img src="پوشه عکس ها/دایره.jpg" alt="image" style="border-radius: 10px; width:100px;">
+            <div class="product-name">کفش مردانه چرم</div>
+                  <div class="product-price">۴۵۹٬۰۰۰ تومان</div>
+                 <a href=""><button style="background-color: #f30b0b;color:#ffffff;font-size: 16PX">مشاهده جزئیات</button></a>
+                </div>
+
+
+
+                <div class="product">
+                  <img src="پوشه عکس ها/دایره.jpg" alt="image" style="border-radius: 10px; width:100px;">
+                  <div class="product-name">کفش مردانه چرم</div>
+                        <div class="product-price">۴۵۹٬۰۰۰ تومان</div>
+                       <a href=""><button style="background-color: #f00606;color:#ffffff;font-size: 16PX">مشاهده جزئیات</button></a>
+                      </div>
+                                
+
+
+                      <div class="product">
+                        <img src="پوشه عکس ها/دایره.jpg" alt="image" style="border-radius: 10px; width:100px;">
+                        <div class="product-name">کفش مردانه چرم</div>
+                              <div class="product-price">۴۵۹٬۰۰۰ تومان</div>
+                             <a href=""><button style="background-color: #ed0c0c;color:#ffffff;font-size: 16PX">مشاهده جزئیات</button></a>
+                            </div>
+
+    
+    <div class="product">
+      <img src="پوشه عکس ها/دایره.jpg" alt="image" style="border-radius: 10px; width:100px;">
+      <div class="product-name">کفش مردانه چرم</div>
+            <div class="product-price">۴۵۹٬۰۰۰ تومان</div>
+           <a href=""><button style="background-color: #f30404;color:#fdfdfd;font-size: 16PX">مشاهده جزئیات</button></a>
+          </div>
+
+          <div class="product">
+            <img src="پوشه عکس ها/دایره.jpg" alt="image" style="border-radius: 10px; width:100px;">
+            <div class="product-name">کفش مردانه چرم</div>
+                  <div class="product-price">۴۵۹٬۰۰۰ تومان</div>
+                 <a href=""><button style="background-color: #f30606;color:#ffffff;font-size: 16PX">مشاهده جزئیات</button></a>
+                </div>
+
+                <body>
+                  <!DOCTYPE html>
+                  <html lang="fa">
+                  <head>
+                  <meta charset="UTF-8">
+                  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                  <title>نوار پایین حرفه‌ای دیجی‌کالا</title>
+                  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+                  
+                  <style>
+                    body {
+                      margin: 0;
+                      font-family: "IRANSans", sans-serif;
+                      direction: rtl;
+                      background-color: #f5f5f5;
+                    }
+                  
+                    .bottom-nav {
+                      position: fixed;
+                      bottom: 0;
+                      right: 0;
+                      left: 0;
+                      height: 65px;
+                      background-color: #fff;
+                      border-top: 1px solid #ddd;
+                      display: flex;
+                      justify-content: space-around;
+                      align-items: center;
+                      z-index: 100;
+                      box-shadow: 0 -1px 5px rgba(0,0,0,0.05);
+                    }
+                  
+                    .nav-item {
+                      text-align: center;
+                      color: #666;
+                      font-size: 12px;
+                      cursor: pointer;
+                      transition: all 0.25s ease;
+                    }
+                  
+                    .nav-item i {
+                      font-size: 23px;
+                      display: block;
+                      margin-bottom: 4px;
+                      transition: transform 0.25s ease;
+                    }
+                  
+                    .nav-item.active {
+                      color: #d32f2f;
+                      transform: translateY(-4px);
+                    }
+                  
+                    .nav-item.active i {
+                      transform: scale(1.2);
+                    }
+                  
+                    .nav-item:hover {
+                      color: #d32f2f;
+                    }
+                  
+                    a {
+                      text-decoration: none;
+                      color: inherit;
+                    }
+                  </style>
+                  
+                  </head>
+                  <body>
+                  
+                  <!-- نوار پایین -->
+                  <div class="bottom-nav" id="bottomNav">
+                    <div class="nav-item active"><a href="دیجی کالا .html"><i class="fa-solid fa-house"></i>خانه</a></div>
+                    <div class="nav-item"><a href="دسته بندی.html"><i class="fa-solid fa-list"></i>دسته‌بندی</a></div>
+                    <div class="nav-item"><a href="سبد خرید.html"><i class="fa-solid fa-cart-shopping"></i>سبد خرید</a></div>
+                    <div class="nav-item"><a href="https://www.digikala.com/magnet/feed/?activeTab=reel"><i class="fa-solid fa-magnet"></i>مگنت</a></div>
+                    <div class="nav-item"><a href="دیجی کالای من.html"><i class="fa-solid fa-user"></i>دیجی‌کالای من</a></div>
+                    </div>
+                  
+
+                <meta charset="UTF-8">
+  <title>پس‌زمینه گرادیان زیبا</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(to right, rgba(6, 240, 220, 0.597), rgba(249, 4, 167, 0.597), rgba(6, 87, 248, 0.597), rgba(253, 1, 182, 0.597));
+    }
+
+
+
+
+    
+
+
+
+
+
+    
+
+    
+         
+                
+                
+
+
+    

@@ -1,0 +1,310 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>دیجی کالا یکی از بزرگ ترین سایت ایران است</title>
+</head>
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فروشگاه</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        #search-bar {
+            width: 80%;
+            padding: 10px;
+            margin: 20px auto;
+            display: block;
+        }
+        .product {
+            padding: 10px;
+            border: 1px solid #ebeee2;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+   
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Document</title>
+</head>
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صفحه نمونه دیجی‌کالا (نسخه اسلایدر)</title>
+
+  <!-- آیکون‌ها -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css">
+
+  <style>
+    body {
+      font-family: "Vazir", sans-serif;
+      margin: 0;
+      background-color: #efefe59c;
+      direction: rtl;
+    }
+
+        header {
+      background-color: #e0d9d9;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      border-bottom: 1px solid #f8f6f6;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header .logo {
+      color: #FF304C;
+      font-weight: bold;
+      font-size: 24px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    header input[type="text"] {
+      width: 50%;
+      padding: 8px 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+      background-color: #f9f9f9;
+    }
+    header .actions {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    header .actions a {
+      color: #333;
+      text-decoration: none;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      transition: color 0.2s;
+    }
+    header .actions a:hover {
+      color: #FF304C;
+    }
+
+    /* ---------- Categories (بدون تغییر) ---------- */
+    .categories {
+      background-color: white;
+      display: flex;
+      overflow-x: auto;
+      white-space: nowrap;
+      padding: 10px;
+      border-bottom: 1px solid #eee;
+    }
+    .categories div {
+      display: inline-block;
+      padding: 8px 15px;
+      margin: 0 5px;
+      border-radius: 20px;
+      background-color: #fafafa;
+      border: 1px solid #eee;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+      font-size: 14px;
+    }
+    .categories div:hover {
+      background-color: #f0f0f0;
+    }
+
+    /* ---------- CSS Slider Styles ---------- */
+    .slider-container {
+      margin: 20px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .slider {
+      position: relative;
+      display: flex;
+      width: 100%;
+      height: 300px; 
+    }
+
+    .slide {
+      min-width: 100%;
+      transition: transform 0.5s ease-in-out;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+      #slide1 { background-color: #f61a30; color: rgb(248, 248, 248); }
+    #slide2 { background-color: #318ecc; color: rgb(217, 217, 217); }
+    #slide3 { background-color: #2ebc69; color: rgb(237, 235, 235); }
+
+    .slide-content {
+      text-align: center;
+    }
+    .slide-content h2 {
+      font-size: 32px;
+      margin: 0 0 10px 0;
+    }
+    .slide-content p {
+      font-size: 18px;
+      margin: 0;
+    }
+    .slide-content img {
+        width: 200px;
+        margin-top: 15px;
+            filter: drop-shadow(0 4px 8px rgba(5, 5, 5, 0.3));
+    }
+
+    
+    .slider-nav input[type="radio"] {
+      display: none;
+    }
+
+   
+    #radio1:checked ~ .slider { transform: translateX(0%); }
+    #radio2:checked ~ .slider { transform: translateX(-100%); }
+    #radio3:checked ~ .slider { transform: translateX(-200%); }
+
+       .slider-dots {
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    .slider-dots label {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      margin: 0 5px;
+      border-radius: 50%;
+      background-color: #bbb;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+#radio1:checked ~ .slider-dots label[for="radio1"],
+    #radio2:checked ~ .slider-dots label[for="radio2"],
+    #radio3:checked ~ .slider-dots label[for="radio3"] {
+      background-color: #f6061e;
+    }
+
+      .product-row-title {
+        padding: 0 20px;
+        margin-top: 20px;
+        font-size: 18px;
+        color: #333;
+    }
+    .product-row {
+      background-color: white;
+      margin: 0 20px 20px 20px;
+      border-radius: 10px;
+      padding: 15px;
+      display: flex;
+      justify-content: flex-start;
+      gap: 20px;
+      overflow-x: auto;
+      border: 1px solid #eee;
+      overflow: hidden;
+    }
+    .product {
+      flex: 0 0 160px;
+      background-color: #fafafa;
+      border: 1px solid #eee;
+      border-radius: 8px;
+      padding: 10px;
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .product:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    .product img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain; 
+      margin-bottom: 10px;
+    }
+    .product-name {
+      font-size: 14px;
+      margin-bottom: 5px;
+      color: #333;
+    }
+    .product-price {
+      color: #ff304c;
+      font-weight: bold;
+    }
+
+   
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #fff;
+      border-top: 1px solid #ddd;
+      color: #666;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  
+  <header>
+    <div class="logo">
+     <img src="پوشه عکس ها/عکس.svg" alt="image" style="border-radius: 25px; width:180px;">
+    </div>
+   <!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فروشگاه</title>
+<style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        #search-bar {
+            width: 80%;
+            padding: 10px;
+            margin: 20px auto;
+            display: block;
+        }
+        .product {
+            padding: 10px;
+            border: 1px solid #ddd;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" id="search-bar" placeholder="محصول را جستجو کنید">
+ <a href="#"a> <img src="پوشه عکس ها/photo22776192027 - Copy - Copy.jpg" alt="image" style="border-radius: 30px; width:35px;">
+    <div id="product-list">
+        
+    </div>
+
+<script>
+        document.getElementById('search-bar').addEventListener('keyup', function() {
+            let filter = this.value.toLowerCase();
+            let products = document.querySelectorAll('.product');
+
+            products.forEach(function(product) {
+                if (product.textContent.toLowerCase().includes(filter)) {
+                    product.style.display = '';
+                } else {
+                    product.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
